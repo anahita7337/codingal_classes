@@ -20,6 +20,7 @@ while task_num <= tot_hmwk:
     done = input(f"Did you finish {current_task}? (y/n): ").lower().strip()
 
     if done == "y":
+        safety_counter = 0
         task_num += 1
         completed_count += 1
     elif done == "n":
