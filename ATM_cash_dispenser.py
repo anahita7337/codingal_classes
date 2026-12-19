@@ -34,3 +34,38 @@ while serving:
             elif value == 5: total_5 += count
             else: total_1 += count
         idx += 1
+
+    customers_served += 1
+    tot_dispensed += amount
+
+    print(f"Transaction complete, {name}!\n")
+
+    again = input("Next customer? (y/n): ").strip().lower()
+    if again != "y":
+        serving = False
+
+print("\n", "=" * 8, "Daily Denomination Report", "=" * 8)
+
+for slot in range(1,7):
+    if slot == 1: 
+        value, total = 100, total_100
+    elif slot == 2:
+        value, total = 50, total_50
+    elif slot == 3:
+        value, total = 20, total_20
+    elif slot == 4:
+        value, total = 10, total_10
+    elif slot == 5:
+        value, total = 5, total_5
+    else:
+        value, total = 1, total_1
+
+    if total > 0:
+        print(f"{value}-unit notes dispensed: {total}", end="")
+        for note in range(total):
+            print("=", end="")
+        print()
+
+print(f"\nCustomers served: {customers_served}")
+print(f"\nTotal dispensed: {tot_dispensed} units")
+print("ATM session closed. Goodbye!")
