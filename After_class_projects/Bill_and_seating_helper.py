@@ -1,6 +1,6 @@
 def tot_bill(bill_amonut, tip_perc):
     final_bill = round(bill_amonut * (1 + tip_perc / 100), 2)
-    
+
     return final_bill
 
 
@@ -9,10 +9,13 @@ tip_perc = 20
 
 final_bill = tot_bill(bill_amount, tip_perc)
 print(
-    "=" * 10, "YOUR BILL", "=" * 10, "\n"
+    "=" * 10,
+    "YOUR BILL",
+    "=" * 10,
+    "\n"
     f"Bill amount: {bill_amount}\n"
     f"Tip percentage: {tip_perc}\n"
-    f"Final bill: {final_bill}\n"
+    f"Final bill: {final_bill}\n",
 )
 
 
